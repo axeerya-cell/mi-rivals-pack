@@ -1,0 +1,14 @@
+{
+  "name": "mi rivals pack kyazh",
+  "textures": [
+    {
+      "name": "dola corner",
+      "replace_ids": [
+        133917828562858
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/axeerya-cell/mi-rivals-pack/main/files/ranks/dola_corner_1.png"
+    }
+  ]
+}
